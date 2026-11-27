@@ -1,0 +1,163 @@
+:root {
+  --ink: #1b1426;
+  --plum: #2c2140;
+  --cream: #fff1cf;
+  --gold: #ffd23f;
+  --orange: #ff8f3f;
+  --mint: #3ee0a1;
+  --sky: #8fd3ff;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --pixel: 'Menlo', 'Consolas', ui-monospace, monospace;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--ink);
+  color: var(--cream);
+  font-family: var(--pixel);
+  overflow: hidden;
+}
+
+#stage {
+  position: relative;
+  width: min(100vw, calc(100vh * 16 / 9));
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+}
+
+.panel {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(560px, 92%);
+  padding: 22px 26px;
+  background: rgba(27, 20, 38, 0.92);
+  border: 3px solid var(--gold);
+  box-shadow: 0 0 0 3px var(--ink), 6px 6px 0 3px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, -50%) scale(0.96);
+  transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out), visibility 0s linear 200ms;
+}
+
+.panel[data-open] {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, -50%) scale(1);
+  transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out), visibility 0s;
+}
+
+.logo {
+  margin: 0 0 6px;
+  font-size: clamp(28px, 5vw, 48px);
+  line-height: 1;
+  letter-spacing: 4px;
+  color: var(--gold);
+  text-shadow: 3px 3px 0 #d0493a, 6px 6px 0 var(--ink);
+}
+.logo span { display: block; }
+.logo span + span { color: var(--sky); text-shadow: 3px 3px 0 #2b6fa8, 6px 6px 0 var(--ink); }
+
+h2 { margin: 0 0 8px; color: var(--gold); font-size: 26px; letter-spacing: 2px; }
+
+.tag { margin: 4px 0 14px; color: #c9c3d6; font-size: 13px; }
+
+.row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 10px 0; }
+
+.btn {
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 10px 16px;
+  color: var(--cream);
+  background: #4a3a66;
+  border: 0;
+  box-shadow: inset -3px -3px 0 rgba(0, 0, 0, 0.35), 0 3px 0 var(--ink);
+  cursor: pointer;
+  transition: transform 120ms var(--ease-out), background-color 120ms var(--ease-out);
+}
+.btn.primary { background: #d0493a; }
+.btn.ghost { background: transparent; box-shadow: inset 0 0 0 2px #5c4b7a; }
+.btn:active { transform: translateY(2px) scale(0.98); }
+.btn:disabled { opacity: 0.55; cursor: default; }
+.btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover:not(:disabled) { background: #5c4b7a; }
+  .btn.primary:hover:not(:disabled) { background: #e25a4a; }
+}
+
+.keys { margin-top: 14px; font-size: 12px; color: #c9c3d6; line-height: 2; }
+.keys b { color: var(--gold); }
+.keys .hint { color: var(--mint); }
+kbd {
+  display: inline-block;
+  min-width: 20px;
+  padding: 0 4px;
+  margin: 0 1px;
+  color: var(--ink);
+  background: var(--cream);
+  box-shadow: 0 2px 0 #8a7a9a;
+  font: inherit;
+  line-height: 18px;
+}
+
+.btn kbd { margin-left: 6px; font-size: 10px; line-height: 14px; }
+#best { color: var(--mint); margin-bottom: 4px; }
+
+.times { list-style: none; padding: 0; margin: 8px auto 12px; max-width: 360px; text-align: left; }
+.times li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 10px;
+  margin: 6px 0;
+  background: var(--plum);
+  border-left: 4px solid #5c4b7a;
+}
+.times li.seat0 { border-left-color: #ffd27a; }
+.times li.seat1 { border-left-color: var(--sky); }
+.times li:first-child { color: var(--gold); }
+
+.esc-hint {
+  position: absolute;
+  right: 92px;
+  bottom: 8px;
+  font-size: 10px;
+  color: #c9c3d6;
+  opacity: 0;
+  transition: opacity 180ms var(--ease-out);
+  pointer-events: none;
+}
+.esc-hint[data-open] { opacity: 0.85; }
+.esc-hint kbd { font-size: 9px; line-height: 13px; min-width: 14px; }
+
+.mute {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  font: inherit;
+  font-size: 10px;
+  padding: 4px 6px;
+  color: #c9c3d6;
+  background: rgba(27, 20, 38, 0.7);
+  border: 1px solid #5c4b7a;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel, .panel[data-open] { transition-property: opacity; transform: translate(-50%, -50%); }
+  .btn, .btn:active { transform: none; }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "From an empty roster to a self-extending agent",
+  "steps": [
+    { "title": "The roster starts empty", "input": "/list", "note": "No plugins ship inside the host." },
+    { "title": "Install Time from a config file", "input": "/install {project}/plugins/time.json", "note": "Plugin 1. Python server from PyPI, pinned. Review the command and answer y." },
+    { "title": "Install Memory from a config file", "input": "/install {project}/plugins/memory.json", "note": "Plugin 2. Node server from npm, pinned. Same path, different runtime." },
+    { "title": "Inspect Time", "input": "/inspect time", "note": "Tools and input schemas come from the server, not from MrLebron." },
+    { "title": "Inspect Memory", "input": "/inspect memory", "note": "A different server, the same discovery path. Nothing here is hard-coded in the host." },
+    { "title": "Show configuration", "input": "/config time", "note": "Default timezone is Asia/Singapore, passed to the server as an argument." },
+    { "title": "Enable Time", "input": "/enable time", "note": "Installed plugins are disabled until you enable them." },
+    { "title": "Enable Memory", "input": "/enable memory" },
+    { "title": "Call Time directly", "input": "/run time get_current_time", "note": "No timezone given, so the configured default applies." },
+    { "title": "Call Memory directly", "input": "/run memory create_entities --json '{\"entities\":[{\"name\":\"MrLebron\",\"entityType\":\"project\",\"observations\":[\"plugins are MCP servers\"]}]}'", "note": "Writes to demo/home/data/memory-demo.jsonl." },
+    { "title": "Read it back", "input": "/run memory read_graph" },
+    { "title": "Let the model use Time", "input": "What time is it in Tokyo right now, and what is 09:00 Singapore time in New York?", "note": "Watch the [time] tags: the plugin that did the work is named on every call." },
+    { "title": "Let the model use Memory", "input": "Use the memory tools to create an entity named User with the observation 'favourite city is Tokyo'." },
+    { "title": "Forget the conversation", "input": "/clear", "note": "The chat history is gone. The graph file is not." },
+    { "title": "Recall it", "input": "Call read_graph on memory with no arguments and tell me my favourite city.", "note": "Persistence comes from the Memory server, not from the host." },
+    { "title": "The agent installs a plugin from a GitHub link", "input": "I need to read web pages. Install the plugin at https://github.com/modelcontextprotocol/servers/tree/main/src/fetch and enable it. Then fetch https://example.com and tell me what it says.", "note": "Plugin 3, a real third-party repo. No manifest, no host change. Approve the install and the enable." },
+    { "title": "Use two plugins in one request", "input": "Fetch https://example.com, then store its page heading in memory as an observation on the User entity.", "note": "The [fetch] and [memory] tags show two plugins cooperating in one turn." },
+    { "title": "The agent installs a local plugin", "input": "I need to roll two 20-sided dice. If you have no tool for that, install the plugin at {project}/dice-plugin/mrlebron-plugin.json, enable it, then roll.", "note": "Plugin 4, a 40-line server written from scratch." },
+    { "title": "Every tool, grouped by plugin", "input": "/tools", "note": "What the agent can call right now." },
+    { "title": "Done", "input": "/list", "note": "Four plugins, none built in. Run demo/reset.sh to start over." }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "squeak-circuit",
+  "version": "1.0.0",
+  "description": "Hamster-ball platform racer: solo time trial or local split-screen versus. Jump, stomp beetles, dodge paws, avoid the pits.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js",
+    "tune": "node tools/tune.js",
+    "e2e": "node tests/e2e.js"
+  },
+  "devDependencies": {
+    "playwright-core": "1.48.2"
+  }
+}

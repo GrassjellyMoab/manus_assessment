@@ -1,0 +1,9 @@
+{
+  "name": "dice",
+  "version": "0.1.0",
+  "description": "Example plugin: a 40-line MCP stdio server in plain Python, no dependencies.",
+  "command": "python3",
+  "args": ["${dir}/server.py", "--seed", "${config.seed}"],
+  "env": {},
+  "config": { "seed": { "default": "7", "description": "Random seed, so demos are repeatable" } }
+}

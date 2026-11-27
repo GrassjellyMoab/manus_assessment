@@ -1,0 +1,2562 @@
+[
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s1__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Hey, Kriya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.00015625,
+  "latency": 0.9448974169790745,
+  "error": null,
+  "wer": 0.05
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s1__Daniel",
+  "variant": "Daniel",
+  "text": "Hey, Krea. Can we push the design review to Thursday afternoon? I still need to finish the Kuba Needs migration notes.",
+  "cost": 0.00015775,
+  "latency": 1.0251598751638085,
+  "error": null,
+  "wer": 0.15
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s1__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 9.725e-05,
+  "latency": 0.7894187918864191,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s1__Karen",
+  "variant": "Karen",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.00014975,
+  "latency": 1.1323972910176963,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s1__Moira",
+  "variant": "Moira",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.00015375,
+  "latency": 0.855629957979545,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s1__Rishi",
+  "variant": "Rishi",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.00015325,
+  "latency": 1.270520665915683,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s1__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.00014925,
+  "latency": 0.9068625420331955,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s1__Samantha",
+  "variant": "Samantha",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.00014925,
+  "latency": 1.1400371668860316,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s2__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Please send the quarterly report to the finance team before Friday and copy Marcus on the thread.",
+  "cost": 0.00012575,
+  "latency": 1.540649666916579,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s2__Daniel",
+  "variant": "Daniel",
+  "text": "Please send the quarterly report to the finance team before Friday and copy Marcus on the thread.",
+  "cost": 0.00012575,
+  "latency": 0.7055524999741465,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s2__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Please send the quarterly report to the finance team before Friday and copy Marcus on the thread.",
+  "cost": 8.125e-05,
+  "latency": 0.8977165839169174,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s2__Karen",
+  "variant": "Karen",
+  "text": "Please send the quarterly report to the finance team before Friday and copy Marcus on the thread.",
+  "cost": 0.00012175,
+  "latency": 0.7385975830256939,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s2__Moira",
+  "variant": "Moira",
+  "text": "Please send the quarterly report to the finance team before Friday and copy Marcus on the thread.",
+  "cost": 0.00012575,
+  "latency": 0.9109640000388026,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s2__Rishi",
+  "variant": "Rishi",
+  "text": "Please send the quarterly report to the finance team before Friday and copy Marcus on the thread.",
+  "cost": 0.00012675,
+  "latency": 0.9170809171628207,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s2__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Please send the quarterly report to the finance team before Friday and copy Marcus on the thread.",
+  "cost": 0.00012325,
+  "latency": 1.3842908751685172,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s2__Samantha",
+  "variant": "Samantha",
+  "text": "Please send the quarterly report to the finance team before Friday and copy Marcus on the thread.",
+  "cost": 0.00012325,
+  "latency": 0.8374511247966439,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s3__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.00012425,
+  "latency": 0.8188386249821633,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s3__Daniel",
+  "variant": "Daniel",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.00012425,
+  "latency": 1.3015412499662489,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s3__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "The new unemployment figures dropped off by 12%, which is better than we expected.",
+  "cost": 7.925e-05,
+  "latency": 0.8734578751027584,
+  "error": null,
+  "wer": 0.25
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s3__Karen",
+  "variant": "Karen",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.00012025,
+  "latency": 0.7495147918816656,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s3__Moira",
+  "variant": "Moira",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.00012725,
+  "latency": 1.0781126250512898,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s3__Rishi",
+  "variant": "Rishi",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.00013075,
+  "latency": 2.169319082982838,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s3__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.00012325,
+  "latency": 1.037058792077005,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s3__Samantha",
+  "variant": "Samantha",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.00012325,
+  "latency": 1.0506136249750853,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s4__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.00014175,
+  "latency": 1.174746833043173,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s4__Daniel",
+  "variant": "Daniel",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.00014175,
+  "latency": 0.7994810410309583,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s4__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 9.375e-05,
+  "latency": 0.801432624924928,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s4__Karen",
+  "variant": "Karen",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.00013975,
+  "latency": 0.8559247921220958,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s4__Moira",
+  "variant": "Moira",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.00014175,
+  "latency": 1.205528958933428,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s4__Rishi",
+  "variant": "Rishi",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.00014275,
+  "latency": 0.9696371250320226,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s4__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.00013725,
+  "latency": 0.8373653329908848,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s4__Samantha",
+  "variant": "Samantha",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.00013725,
+  "latency": 1.158921374939382,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s5__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.00012475,
+  "latency": 2.3279015838634223,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s5__Daniel",
+  "variant": "Daniel",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.00012475,
+  "latency": 0.6086643328890204,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s5__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 8.425e-05,
+  "latency": 1.069342124974355,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s5__Karen",
+  "variant": "Karen",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.00012475,
+  "latency": 1.5756402090191841,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s5__Moira",
+  "variant": "Moira",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.00012675,
+  "latency": 1.186074374942109,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s5__Rishi",
+  "variant": "Rishi",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.00012875,
+  "latency": 1.038322125095874,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s5__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.00012475,
+  "latency": 0.9785204171203077,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s5__Samantha",
+  "variant": "Samantha",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.00012475,
+  "latency": 0.737579541048035,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s6__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.00011175,
+  "latency": 1.0534914589952677,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s6__Daniel",
+  "variant": "Daniel",
+  "text": "Let's grab lunch at the Hawker Centre near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.00011025,
+  "latency": 1.9946664159651846,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s6__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Let's grab lunch at the food center near Tanjong Pagar around noon tomorrow.",
+  "cost": 7.575e-05,
+  "latency": 1.2537332088686526,
+  "error": null,
+  "wer": 0.07692307692307693
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s6__Karen",
+  "variant": "Karen",
+  "text": "Let's grab lunch at the Haukas Center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.00011075,
+  "latency": 1.127171042142436,
+  "error": null,
+  "wer": 0.07692307692307693
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s6__Moira",
+  "variant": "Moira",
+  "text": "Let's grab lunch at the Hawker Centre near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.00010975,
+  "latency": 2.2034017080441117,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s6__Rishi",
+  "variant": "Rishi",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.00011325,
+  "latency": 0.8783249170519412,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s6__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Let's grab lunch at the Hawker Centre near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.00010875,
+  "latency": 0.6775065411347896,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s6__Samantha",
+  "variant": "Samantha",
+  "text": "Let's grab lunch at the Hawker Centre near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.00010875,
+  "latency": 2.3010254169348627,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s7__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.00011725,
+  "latency": 2.3519967501051724,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s7__Daniel",
+  "variant": "Daniel",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.00011725,
+  "latency": 0.8580017499625683,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s7__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 7.875e-05,
+  "latency": 1.6430958327837288,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s7__Karen",
+  "variant": "Karen",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.00011375,
+  "latency": 1.094507500063628,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s7__Moira",
+  "variant": "Moira",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.00011925,
+  "latency": 0.885180083103478,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s7__Rishi",
+  "variant": "Rishi",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.00012125,
+  "latency": 0.9069822919555008,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s7__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.00011425,
+  "latency": 0.875912707997486,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s7__Samantha",
+  "variant": "Samantha",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.00011425,
+  "latency": 1.044086875161156,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s8__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.00013525,
+  "latency": 2.4056863749865443,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s8__Daniel",
+  "variant": "Daniel",
+  "text": "Our PostgreSQL database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.00013525,
+  "latency": 0.8148148749023676,
+  "error": null,
+  "wer": 0.05555555555555555
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s8__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 8.825e-05,
+  "latency": 2.402727583888918,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s8__Karen",
+  "variant": "Karen",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.00013475,
+  "latency": 0.8188351250719279,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s8__Moira",
+  "variant": "Moira",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.00013925,
+  "latency": 0.8655902079772204,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s8__Rishi",
+  "variant": "Rishi",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.00014225,
+  "latency": 0.8103676252067089,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s8__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Our PostgreSQL database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.00013375,
+  "latency": 2.3577686669304967,
+  "error": null,
+  "wer": 0.05555555555555555
+ },
+ {
+  "model": "chat:google/gemini-3.1-flash-lite",
+  "clip": "s8__Samantha",
+  "variant": "Samantha",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.00013375,
+  "latency": 1.1397113751154393,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s1__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0003065,
+  "latency": 1.541850792011246,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s1__Daniel",
+  "variant": "Daniel",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0003065,
+  "latency": 1.2383472910150886,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s1__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Hi Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0001945,
+  "latency": 1.6928624589927495,
+  "error": null,
+  "wer": 0.05
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s1__Karen",
+  "variant": "Karen",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0002995,
+  "latency": 1.5454087499529123,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s1__Moira",
+  "variant": "Moira",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0003075,
+  "latency": 1.307700667064637,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s1__Rishi",
+  "variant": "Rishi",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0003065,
+  "latency": 1.2891643329057842,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s1__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0002985,
+  "latency": 1.9712575830053538,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s1__Samantha",
+  "variant": "Samantha",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0002985,
+  "latency": 1.271368042100221,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s2__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0002545,
+  "latency": 5.296524958917871,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s2__Daniel",
+  "variant": "Daniel",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0002545,
+  "latency": 1.8617868749424815,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s2__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0001655,
+  "latency": 1.3606632919982076,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s2__Karen",
+  "variant": "Karen",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0002465,
+  "latency": 2.4342453749850392,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s2__Moira",
+  "variant": "Moira",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0002545,
+  "latency": 2.0319075831212103,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s2__Rishi",
+  "variant": "Rishi",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0002565,
+  "latency": 1.2381849160883576,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s2__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0002495,
+  "latency": 1.3784174579195678,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s2__Samantha",
+  "variant": "Samantha",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0002495,
+  "latency": 1.7934321670327336,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s3__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0002485,
+  "latency": 1.8722196251619607,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s3__Daniel",
+  "variant": "Daniel",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0002485,
+  "latency": 1.3606549161486328,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s3__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0001645,
+  "latency": 1.434531332924962,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s3__Karen",
+  "variant": "Karen",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0002405,
+  "latency": 1.2341381658334285,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s3__Moira",
+  "variant": "Moira",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0002545,
+  "latency": 1.3402446249965578,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s3__Rishi",
+  "variant": "Rishi",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0002615,
+  "latency": 1.363228915957734,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s3__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0002465,
+  "latency": 1.3048982911277562,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s3__Samantha",
+  "variant": "Samantha",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0002465,
+  "latency": 1.690987957874313,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s4__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0002835,
+  "latency": 1.8200736250728369,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s4__Daniel",
+  "variant": "Daniel",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0002835,
+  "latency": 1.4741317920852453,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s4__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0001875,
+  "latency": 1.2763234581798315,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s4__Karen",
+  "variant": "Karen",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0002795,
+  "latency": 1.7252488329540938,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s4__Moira",
+  "variant": "Moira",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0002835,
+  "latency": 2.2010182498488575,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s4__Rishi",
+  "variant": "Rishi",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0002855,
+  "latency": 1.3750910409726202,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s4__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0002745,
+  "latency": 1.3961957080755383,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s4__Samantha",
+  "variant": "Samantha",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0002745,
+  "latency": 1.8904711671639234,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s5__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0002495,
+  "latency": 1.9277661670930684,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s5__Daniel",
+  "variant": "Daniel",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0002495,
+  "latency": 1.2387386248447,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s5__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0001685,
+  "latency": 1.307257500011474,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s5__Karen",
+  "variant": "Karen",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0002495,
+  "latency": 1.51093520806171,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s5__Moira",
+  "variant": "Moira",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0002535,
+  "latency": 1.2147726670373231,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s5__Rishi",
+  "variant": "Rishi",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0002575,
+  "latency": 1.4624604159034789,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s5__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0002495,
+  "latency": 1.5125101660378277,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s5__Samantha",
+  "variant": "Samantha",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0002495,
+  "latency": 1.4805868749972433,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s6__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Let's grab lunch at the Hawker Centre near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0002205,
+  "latency": 1.3130659579765052,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s6__Daniel",
+  "variant": "Daniel",
+  "text": "Let's grab lunch at the Hawker Centre near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0002205,
+  "latency": 1.7186642079614103,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s6__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Let's grab lunch at the Hawker Centre near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0001515,
+  "latency": 1.763243667082861,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s6__Karen",
+  "variant": "Karen",
+  "text": "Let's grab lunch at the Hawker Centre near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0002155,
+  "latency": 1.2654883340001106,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s6__Moira",
+  "variant": "Moira",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0002225,
+  "latency": 1.4497539580333978,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s6__Rishi",
+  "variant": "Rishi",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0002265,
+  "latency": 1.6197384588886052,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s6__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Let's grab lunch at the Hawker Centre near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0002175,
+  "latency": 1.5421173330396414,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s6__Samantha",
+  "variant": "Samantha",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0002205,
+  "latency": 1.2485999579075724,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s7__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.0002345,
+  "latency": 1.7371720410883427,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s7__Daniel",
+  "variant": "Daniel",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.0002345,
+  "latency": 1.682107707951218,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s7__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.0001575,
+  "latency": 1.2422679169103503,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s7__Karen",
+  "variant": "Karen",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.0002275,
+  "latency": 1.587793666869402,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s7__Moira",
+  "variant": "Moira",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.0002385,
+  "latency": 1.310572334099561,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s7__Rishi",
+  "variant": "Rishi",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.0002425,
+  "latency": 1.221905916929245,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s7__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.0002285,
+  "latency": 1.100327666848898,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s7__Samantha",
+  "variant": "Samantha",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.0002285,
+  "latency": 1.1707030420657247,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s8__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0002705,
+  "latency": 1.4862582499627024,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s8__Daniel",
+  "variant": "Daniel",
+  "text": "Our PostgreSQL database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0002705,
+  "latency": 1.9380047910381109,
+  "error": null,
+  "wer": 0.05555555555555555
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s8__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0001765,
+  "latency": 1.2320767908822745,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s8__Karen",
+  "variant": "Karen",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0002695,
+  "latency": 1.4241517500486225,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s8__Moira",
+  "variant": "Moira",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0002785,
+  "latency": 1.2882787918206304,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s8__Rishi",
+  "variant": "Rishi",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0002845,
+  "latency": 1.3325661250855774,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s8__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0002675,
+  "latency": 2.0941729159094393,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:google/gemini-3-flash-preview",
+  "clip": "s8__Samantha",
+  "variant": "Samantha",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0002675,
+  "latency": 1.2283592920284718,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s1__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0001746,
+  "latency": 1.2522400829475373,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s1__Daniel",
+  "variant": "Daniel",
+  "text": "Hey Briar, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0001746,
+  "latency": 1.2500085830688477,
+  "error": null,
+  "wer": 0.05
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s1__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration.",
+  "cost": 0.0001452,
+  "latency": 1.3736421668436378,
+  "error": null,
+  "wer": 0.05
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s1__Karen",
+  "variant": "Karen",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0001728,
+  "latency": 1.086211249930784,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s1__Moira",
+  "variant": "Moira",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0001746,
+  "latency": 1.1236775000579655,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s1__Rishi",
+  "variant": "Rishi",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0001746,
+  "latency": 1.363002167083323,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s1__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0001728,
+  "latency": 1.3534108342137188,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s1__Samantha",
+  "variant": "Samantha",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0001728,
+  "latency": 1.1425586249679327,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s2__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Please send the quarterly report to the finance team before Friday and copy Marcus on the thread.",
+  "cost": 0.0001506,
+  "latency": 1.2634940000716597,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s2__Daniel",
+  "variant": "Daniel",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.000153,
+  "latency": 1.1461239999625832,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s2__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Please send the quarterly report to the finance team before Friday and copy Marcus on it.",
+  "cost": 0.0001266,
+  "latency": 1.033715666970238,
+  "error": null,
+  "wer": 0.11764705882352941
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s2__Karen",
+  "variant": "Karen",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0001512,
+  "latency": 1.0883964579552412,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s2__Moira",
+  "variant": "Moira",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.000153,
+  "latency": 1.1408797919284552,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s2__Rishi",
+  "variant": "Rishi",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0001536,
+  "latency": 1.1723712079692632,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s2__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Please send the quarterly report to the finance team before Friday and copy Marcus on the thread.",
+  "cost": 0.0001494,
+  "latency": 1.1751362918876112,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s2__Samantha",
+  "variant": "Samantha",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0001518,
+  "latency": 1.0784270830918103,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s3__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0001482,
+  "latency": 1.0322113330475986,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s3__Daniel",
+  "variant": "Daniel",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0001482,
+  "latency": 1.7124543329700828,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s3__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "The new ongoing flow reduced drop by 12 percent, which is better than we expected.",
+  "cost": 0.0001284,
+  "latency": 1.457127292174846,
+  "error": null,
+  "wer": 0.125
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s3__Karen",
+  "variant": "Karen",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0001464,
+  "latency": 1.8069948749616742,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s3__Moira",
+  "variant": "Moira",
+  "text": "The new onboarding flow reduced drop-off by 12 percent, which is better than we expected.",
+  "cost": 0.0001524,
+  "latency": 1.211621708003804,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s3__Rishi",
+  "variant": "Rishi",
+  "text": "The new onboarding flow reduced drop-off by 12 percent, which is better than we expected.",
+  "cost": 0.0001536,
+  "latency": 1.030435249907896,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s3__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "The new onboarding flow reduced drop-off by 12 percent, which is better than we expected.",
+  "cost": 0.00015,
+  "latency": 1.0572697499301285,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s3__Samantha",
+  "variant": "Samantha",
+  "text": "The new onboarding flow reduced drop-off by 12 percent, which is better than we expected.",
+  "cost": 0.00015,
+  "latency": 1.1396361249499023,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s4__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0001632,
+  "latency": 1.0854412920307368,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s4__Daniel",
+  "variant": "Daniel",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0001632,
+  "latency": 1.4722062919754535,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s4__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check it out.",
+  "cost": 0.0001404,
+  "latency": 1.0363001658115536,
+  "error": null,
+  "wer": 0.1
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s4__Karen",
+  "variant": "Karen",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0001626,
+  "latency": 1.2278946251608431,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s4__Moira",
+  "variant": "Moira",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0001632,
+  "latency": 1.3058839160948992,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s4__Rishi",
+  "variant": "Rishi",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0001638,
+  "latency": 1.361448708921671,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s4__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0001614,
+  "latency": 1.1480834579560906,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s4__Samantha",
+  "variant": "Samantha",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.0001614,
+  "latency": 1.1085220421664417,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s5__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0001512,
+  "latency": 0.9851809579413384,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s5__Daniel",
+  "variant": "Daniel",
+  "text": "Thanks for the quick turnaround, I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0001512,
+  "latency": 1.2737610838375986,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s5__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Thanks for the quick turnaround, I'll review the pull request tonight and leave comments on it.",
+  "cost": 0.000129,
+  "latency": 1.0563455000519753,
+  "error": null,
+  "wer": 0.0625
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s5__Karen",
+  "variant": "Karen",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0001512,
+  "latency": 1.1504887919873,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s5__Moira",
+  "variant": "Moira",
+  "text": "Thanks for the quick turnaround, I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0001518,
+  "latency": 1.1914777080528438,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s5__Rishi",
+  "variant": "Rishi",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.000153,
+  "latency": 1.2295883749611676,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s5__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0001512,
+  "latency": 1.072988374857232,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s5__Samantha",
+  "variant": "Samantha",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0001512,
+  "latency": 1.028224082896486,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s6__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0001428,
+  "latency": 1.1390142918098718,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s6__Daniel",
+  "variant": "Daniel",
+  "text": "Let's grab lunch at the hawker centre near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0001428,
+  "latency": 1.136865874985233,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s6__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Let's grab lunch at the Holocene at 1 p.m. and then head to the park around 2.",
+  "cost": 0.0001386,
+  "latency": 1.2093889170791954,
+  "error": null,
+  "wer": 1.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s6__Karen",
+  "variant": "Karen",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0001416,
+  "latency": 1.3270757079590112,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s6__Moira",
+  "variant": "Moira",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0001428,
+  "latency": 1.079105582786724,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s6__Rishi",
+  "variant": "Rishi",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.000144,
+  "latency": 1.1399064580909908,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s6__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0001422,
+  "latency": 0.9887697908561677,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s6__Samantha",
+  "variant": "Samantha",
+  "text": "Let's grab lunch at the Hawker Centre near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0001422,
+  "latency": 1.1835193750448525,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s7__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.0001482,
+  "latency": 1.1053333329036832,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s7__Daniel",
+  "variant": "Daniel",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.0001482,
+  "latency": 1.1485451250337064,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s7__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit?",
+  "cost": 0.0001248,
+  "latency": 0.9960521250031888,
+  "error": null,
+  "wer": 0.1111111111111111
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s7__Karen",
+  "variant": "Karen",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.0001464,
+  "latency": 1.1691429170314223,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s7__Moira",
+  "variant": "Moira",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.0001488,
+  "latency": 1.1693554169032723,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s7__Rishi",
+  "variant": "Rishi",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.00015,
+  "latency": 1.0776275410316885,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s7__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.000147,
+  "latency": 1.1115659580100328,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s7__Samantha",
+  "variant": "Samantha",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.000147,
+  "latency": 1.1235025830101222,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s8__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Our PostgreSQL database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0001608,
+  "latency": 1.1090006660670042,
+  "error": null,
+  "wer": 0.05555555555555555
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s8__Daniel",
+  "variant": "Daniel",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0001608,
+  "latency": 1.1755127089563757,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s8__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "The postgis database is running out of disk space, so we need to archive the old analytics records.",
+  "cost": 0.0001386,
+  "latency": 1.2407319168560207,
+  "error": null,
+  "wer": 0.16666666666666666
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s8__Karen",
+  "variant": "Karen",
+  "text": "The PostgreSQL database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0001608,
+  "latency": 1.2312028750311583,
+  "error": null,
+  "wer": 0.1111111111111111
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s8__Moira",
+  "variant": "Moira",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0001626,
+  "latency": 1.2011727499775589,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s8__Rishi",
+  "variant": "Rishi",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0001644,
+  "latency": 1.180132000008598,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s8__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0001602,
+  "latency": 1.1103003330063075,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:openai/gpt-audio-mini",
+  "clip": "s8__Samantha",
+  "variant": "Samantha",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0001602,
+  "latency": 1.089988083112985,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s1__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.000719,
+  "latency": 1.2250549998134375,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s1__Daniel",
+  "variant": "Daniel",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.000719,
+  "latency": 1.4905588750261813,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s1__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still have to finish the Kubernetes migration notes.",
+  "cost": 0.000219,
+  "latency": 1.113609624793753,
+  "error": null,
+  "wer": 0.05
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s1__Karen",
+  "variant": "Karen",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0007909,
+  "latency": 1.4039322091266513,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s1__Moira",
+  "variant": "Moira",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.000719,
+  "latency": 2.0253113750368357,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s1__Rishi",
+  "variant": "Rishi",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.000719,
+  "latency": 0.8877344999928027,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s1__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.0007909,
+  "latency": 1.6363020420540124,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s1__Samantha",
+  "variant": "Samantha",
+  "text": "Hey Priya, can we push the design review to Thursday afternoon? I still need to finish the Kubernetes migration notes.",
+  "cost": 0.000719,
+  "latency": 1.008499916875735,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s2__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0005178,
+  "latency": 1.329606292070821,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s2__Daniel",
+  "variant": "Daniel",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0005178,
+  "latency": 0.713561916956678,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s2__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Please send the quarterly report to the finance team before Friday and copy Marcus on the thread.",
+  "cost": 0.00023925,
+  "latency": 1.2261364997830242,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s2__Karen",
+  "variant": "Karen",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0005178,
+  "latency": 0.780570707982406,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s2__Moira",
+  "variant": "Moira",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.00056958,
+  "latency": 1.3108753329142928,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s2__Rishi",
+  "variant": "Rishi",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.00056958,
+  "latency": 1.2411761661060154,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s2__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0005178,
+  "latency": 1.0942630839999765,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s2__Samantha",
+  "variant": "Samantha",
+  "text": "Please send the quarterly report to the finance team before Friday, and copy Marcus on the thread.",
+  "cost": 0.0005178,
+  "latency": 0.7322941250167787,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s3__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.00056958,
+  "latency": 1.1414161249995232,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s3__Daniel",
+  "variant": "Daniel",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0005178,
+  "latency": 0.7773801670409739,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s3__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0002178,
+  "latency": 0.9030984172131866,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s3__Karen",
+  "variant": "Karen",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0005178,
+  "latency": 1.5991893338505179,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s3__Moira",
+  "variant": "Moira",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0005178,
+  "latency": 0.6887337919324636,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s3__Rishi",
+  "variant": "Rishi",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0005178,
+  "latency": 0.7861140409950167,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s3__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.00056958,
+  "latency": 1.4061738748569041,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s3__Samantha",
+  "variant": "Samantha",
+  "text": "The new onboarding flow reduced drop-off by 12%, which is better than we expected.",
+  "cost": 0.0005178,
+  "latency": 1.5714347078464925,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s4__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.00068057,
+  "latency": 1.396881917025894,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s4__Daniel",
+  "variant": "Daniel",
+  "text": "I think the bug is in the authentication middleware. So let's roll back the last deploy and check the logs.",
+  "cost": 0.0006187,
+  "latency": 1.2436399168800563,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s4__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.00024057,
+  "latency": 0.9929314160253853,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s4__Karen",
+  "variant": "Karen",
+  "text": "I think the bug is in the authentication middleware. So let's roll back the last deploy and check the logs.",
+  "cost": 0.0006187,
+  "latency": 0.9838153331074864,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s4__Moira",
+  "variant": "Moira",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.00068057,
+  "latency": 1.4883591670077294,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s4__Rishi",
+  "variant": "Rishi",
+  "text": "I think the bug is in the authentication middleware. So let's roll back the last deploy and check the logs.",
+  "cost": 0.0006187,
+  "latency": 1.0218912500422448,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s4__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.00057057,
+  "latency": 1.161595290992409,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s4__Samantha",
+  "variant": "Samantha",
+  "text": "I think the bug is in the authentication middleware, so let's roll back the last deploy and check the logs.",
+  "cost": 0.00057057,
+  "latency": 1.4707175409421325,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s5__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.00056991,
+  "latency": 1.5718128341250122,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s5__Daniel",
+  "variant": "Daniel",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0005181,
+  "latency": 2.015151291852817,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s5__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.00023991,
+  "latency": 0.9727525000926107,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s5__Karen",
+  "variant": "Karen",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.00056991,
+  "latency": 1.2861560001038015,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s5__Moira",
+  "variant": "Moira",
+  "text": "Thanks for the quick 10 around. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0005187,
+  "latency": 1.492137333843857,
+  "error": null,
+  "wer": 0.125
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s5__Rishi",
+  "variant": "Rishi",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0005181,
+  "latency": 1.7181442498695105,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s5__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.00056991,
+  "latency": 1.4693143339827657,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s5__Samantha",
+  "variant": "Samantha",
+  "text": "Thanks for the quick turnaround. I'll review the pull request tonight and leave comments on GitHub.",
+  "cost": 0.0005181,
+  "latency": 1.3799137498717755,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s6__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.00045958,
+  "latency": 0.948633125051856,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s6__Daniel",
+  "variant": "Daniel",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.00045958,
+  "latency": 1.0674503340851516,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s6__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Let's grab lunch at the Hawker Center near the Tenjong Pakar around noon tomorrow.",
+  "cost": 0.0001178,
+  "latency": 1.0635587079450488,
+  "error": null,
+  "wer": 0.23076923076923078
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s6__Karen",
+  "variant": "Karen",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0004178,
+  "latency": 1.0117526249960065,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s6__Moira",
+  "variant": "Moira",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0004178,
+  "latency": 0.7468010419979692,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s6__Rishi",
+  "variant": "Rishi",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.00045958,
+  "latency": 1.2202771250158548,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s6__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.00045958,
+  "latency": 1.0920933331362903,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s6__Samantha",
+  "variant": "Samantha",
+  "text": "Let's grab lunch at the hawker center near Tanjong Pagar around noon tomorrow.",
+  "cost": 0.0004178,
+  "latency": 1.1305439160205424,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s7__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.0004175,
+  "latency": 1.256066625006497,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s7__Daniel",
+  "variant": "Daniel",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.0004175,
+  "latency": 1.1037370830308646,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s7__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.00012925,
+  "latency": 0.9614624169189483,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s7__Karen",
+  "variant": "Karen",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.00045925,
+  "latency": 1.0441529168747365,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s7__Moira",
+  "variant": "Moira",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.00056925,
+  "latency": 1.3674599579535425,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s7__Rishi",
+  "variant": "Rishi",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.00056925,
+  "latency": 1.4577886669430882,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s7__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.00045925,
+  "latency": 1.1322171250358224,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s7__Samantha",
+  "variant": "Samantha",
+  "text": "Can you book a meeting room for six people and order coffee for the client visit on Monday?",
+  "cost": 0.00045925,
+  "latency": 1.0769099588505924,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s8__Daniel-noisy",
+  "variant": "Daniel-noisy",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.00067991,
+  "latency": 1.4210765841417015,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s8__Daniel",
+  "variant": "Daniel",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0006181,
+  "latency": 0.9736214580480009,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s8__Karen-fast",
+  "variant": "Karen-fast",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.00023991,
+  "latency": 1.2562716659158468,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s8__Karen",
+  "variant": "Karen",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.00067991,
+  "latency": 1.478736334014684,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s8__Moira",
+  "variant": "Moira",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0006181,
+  "latency": 1.2743378749582916,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s8__Rishi",
+  "variant": "Rishi",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.0006181,
+  "latency": 2.6050188748631626,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s8__Samantha-noisy",
+  "variant": "Samantha-noisy",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.00067991,
+  "latency": 1.5136064169928432,
+  "error": null,
+  "wer": 0.0
+ },
+ {
+  "model": "chat:mistralai/voxtral-small-24b-2507",
+  "clip": "s8__Samantha",
+  "variant": "Samantha",
+  "text": "Our Postgres database is running out of disk space, so we need to archive the old analytics tables.",
+  "cost": 0.00067991,
+  "latency": 1.6977980411611497,
+  "error": null,
+  "wer": 0.0
+ }
+]

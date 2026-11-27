@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Squeak Circuit</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main id="stage">
+    <canvas id="game" width="640" height="360" aria-label="Squeak Circuit race view"></canvas>
+
+    <section id="menu" class="panel" data-open>
+      <h1 class="logo"><span>SQUEAK</span><span>CIRCUIT</span></h1>
+      <p class="tag">Roll, hop and bonk your way out of the cage. Mind the gaps.</p>
+      <div class="row">
+        <button id="btn-solo" class="btn primary">Solo time trial <kbd>1</kbd></button>
+        <button id="btn-versus" class="btn">Local versus <kbd>2</kbd></button>
+      </div>
+      <p id="best" class="tag"></p>
+      <div class="keys">
+        <div><b>P1</b> <kbd>A</kbd><kbd>D</kbd> roll <kbd>W</kbd> jump <kbd>S</kbd> slam / brake</div>
+        <div><b>P2</b> <kbd>&larr;</kbd><kbd>&rarr;</kbd> roll <kbd>&uarr;</kbd> jump <kbd>&darr;</kbd> slam / brake</div>
+        <div class="hint">Hold jump for height. Land on beetles. Falls send you back to the last flag.</div>
+        <div><kbd>Esc</kbd> quit to menu &nbsp; <kbd>R</kbd> restart &nbsp; <kbd>M</kbd> mute</div>
+      </div>
+    </section>
+
+    <section id="results" class="panel">
+      <h2 id="results-title">Winner</h2>
+      <ol id="times" class="times"></ol>
+      <p id="results-sub" class="tag"></p>
+      <div class="row">
+        <button id="btn-rematch" class="btn primary">Rematch <kbd>Enter</kbd></button>
+        <button id="btn-menu" class="btn ghost">Menu <kbd>Esc</kbd></button>
+      </div>
+    </section>
+
+    <div id="esc-hint" class="esc-hint"><kbd>Esc</kbd> quit &nbsp; <kbd>R</kbd> restart</div>
+    <button id="btn-mute" class="mute" aria-label="Toggle sound">SOUND ON</button>
+  </main>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

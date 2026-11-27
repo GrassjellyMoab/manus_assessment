@@ -1,0 +1,11 @@
+{
+  "name": "time",
+  "version": "2026.11.18",
+  "description": "Current time and timezone conversion (mcp-server-time, PyPI, pinned).",
+  "command": "uvx",
+  "args": ["mcp-server-time==2026.11.18", "--local-timezone", "${config.timezone}"],
+  "env": {},
+  "config": {
+    "timezone": { "default": "Asia/Singapore", "description": "IANA timezone used as the server's local timezone" }
+  }
+}

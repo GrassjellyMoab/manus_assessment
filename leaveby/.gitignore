@@ -1,0 +1,9 @@
+.npm-cache
+node_modules
+out
+dist
+.superpowers
+.electron-cache
+.env
+.env.*
+shots/live*

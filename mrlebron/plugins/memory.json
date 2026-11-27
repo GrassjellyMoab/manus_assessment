@@ -1,0 +1,11 @@
+{
+  "name": "memory",
+  "version": "2.2.1",
+  "description": "Persistent knowledge-graph memory (@modelcontextprotocol/server-memory, npm, pinned).",
+  "command": "npx",
+  "args": ["-y", "@modelcontextprotocol/server-memory@2.2.1"],
+  "env": { "MEMORY_FILE_PATH": "${config.file}" },
+  "config": {
+    "file": { "default": "${home}/data/memory-demo.jsonl", "description": "File that stores the memory graph" }
+  }
+}

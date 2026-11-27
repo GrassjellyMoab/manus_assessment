@@ -1,0 +1,7 @@
+node_modules
+dist
+.cft
+.pw-browsers
+.superpowers
+test-results
+playwright-report

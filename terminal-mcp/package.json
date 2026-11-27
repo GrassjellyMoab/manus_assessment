@@ -1,0 +1,27 @@
+{
+  "name": "terminal-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that gives agents persistent, controllable PTY terminal sessions",
+  "type": "module",
+  "bin": { "terminal-mcp": "dist/index.js" },
+  "files": ["dist", "README.md"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "postinstall": "node scripts/fix-pty-perms.mjs",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "npm run build && node --import tsx --test --test-concurrency=1 test/*.test.ts",
+    "demo": "npm run build && node --import tsx demo/demo.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "node-pty": "^1.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}

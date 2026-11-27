@@ -1,0 +1,11 @@
+{
+  "name": "mrlebron",
+  "version": "0.1.0",
+  "description": "MrLebron: a local AI agent harness whose only extension point is MCP-over-stdio plugins.",
+  "type": "module",
+  "bin": { "mrlebron": "bin/mrlebron.js" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "dependencies": { "@modelcontextprotocol/sdk": "1.32.2" },
+  "license": "MIT"
+}

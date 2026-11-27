@@ -1,0 +1,4 @@
+node_modules/
+# Recreated by demo/reset.sh
+demo/home/
+demo/project/

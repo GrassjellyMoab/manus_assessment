@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>What this server can see</title>
+<style>body{font:16px/1.5 system-ui;max-width:42rem;margin:2rem auto;padding:0 1rem}td,th{border-bottom:1px solid #ccc;padding:.3rem .6rem;text-align:left}</style></head>
+<body>
+<h1>What this server can see and store</h1>
+<p>This page describes the prototype's design. Each row is backed by a test in <code>tests/</code>. See <code>SECURITY.md</code> for the full claims table and the list of things it does not protect.</p>
+<table>
+<tr><th>Item</th><th>Server sees it?</th><th>Stored on disk?</th></tr>
+<tr><td>Message text</td><td>No (AES-256-GCM, keys never sent to the server)</td><td>No</td></tr>
+<tr><td>Room secret (the part after # in the invite link)</td><td>No (browsers do not send the fragment)</td><td>No</td></tr>
+<tr><td>Hash of the room secret (room id)</td><td>Yes</td><td>Yes, until the room expires or is burned</td></tr>
+<tr><td>Per-room public keys and fingerprints of members</td><td>Yes</td><td>Yes, until the room expires or is burned</td></tr>
+<tr><td>Your IP address and connection times</td><td>Yes (it is a network server)</td><td>Not by this code. Your host or proxy may log it.</td></tr>
+<tr><td>Who messages whom, message count, padded size bucket</td><td>Yes, in memory while relaying</td><td>No</td></tr>
+<tr><td>Display names</td><td>No (sent inside encrypted messages)</td><td>No</td></tr>
+</table>
+<p>Not protected: a malicious server can serve altered JavaScript. Compare <a href="/build-hash">/build-hash</a> against your own copy of the source with <code>npm run verify-build</code>.</p>
+</body></html>
